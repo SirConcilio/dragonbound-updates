@@ -1,19 +1,17 @@
-# Dragonbound • Aggiornamenti per i giocatori
+# Dragonbound · Aggiornamenti per i giocatori
 
-[Scarica Dragonbound Launcher 0.9 Alpha per Windows](https://raw.githubusercontent.com/SirConcilio/dragonbound-updates/main/downloads/Dragonbound-0.9-Alpha-Setup.exe)
+**[Scarica Dragonbound Launcher 0.9.0.2 Alpha per Windows](https://github.com/SirConcilio/dragonbound-updates/raw/refs/heads/main/downloads/Dragonbound-0.9-Alpha-Setup.exe)**
 
-Apri l’installer, scegli **Installa e apri** e configura il tuo account Minecraft Java in Prism. Scegli **Lite** oppure **Ultra** e premi **Aggiorna e gioca**. Il launcher controlla il canale Alpha anche quando il server di gioco è spento.
+Puoi anche aprire la [pagina del file](downloads/Dragonbound-0.9-Alpha-Setup.exe) e premere **Download raw file**. Chiudi l'eventuale launcher aperto, avvia l'installer e scegli **Installa e apri**.
 
-Se hai già la prima Alpha, puoi collegarla da **Impostazioni → Endpoint HTTPS degli aggiornamenti**. Incolla questo indirizzo, salva e scegli **Aggiornamenti → Controlla aggiornamenti**.
+## Aggiornare e giocare
 
-```text
-https://raw.githubusercontent.com/SirConcilio/dragonbound-updates/main
-```
+Scegli **Lite** o **Ultra** e premi **Aggiorna e gioca**. Per scaricare un aggiornamento e giocare più tardi usa **Aggiornamenti → Installa aggiornamento modpack**. Alcune mod richiedono una conferma in Prism. Il canale funziona anche con il mondo multiplayer spento.
 
-La prima build del modpack è **0.8.2 – Jewels of Berk**. La build attualmente disponibile è indicata nell’[indice Alpha](channels/alpha.json). Quando viene pubblicata un’espansione, il launcher legge l’indice aggiornato e scarica i contenuti necessari.
+Il canale Alpha è preconfigurato. Se compare un errore dopo aver incollato un indirizzo, scegli **Impostazioni → Usa aggiornamenti ufficiali → Salva impostazioni**. L'[indice Alpha](channels/alpha.json) mostra la build pubblicata. Il campo **Server Minecraft multiplayer** serve quando viene comunicato l'indirizzo del mondo.
 
-L’installer Windows 0.9.0.1 Alpha è privo di firma digitale. SHA-256 del file distribuito:
+## Entrare con un nickname
 
-```text
-89d64eae17ff0e4e02d8230f46526728d4e21d71e9f3f835e66d7d16d61953f8
-```
+Apri **Account**, scrivi il nome e premi **Accedi con il nome**. Il nickname resta su questo PC. Per il singleplayer offline prepara prima modpack e gioco online. In Prism verifica un account Microsoft con Minecraft Java e aggiungi un profilo offline con lo stesso nickname. Poi scegli **Gioca → Gioca offline come …**. Per il server autenticato seleziona in Prism l'account Microsoft.
+
+Il modpack corrente è **0.8.2 – Jewels of Berk**. L'installer Windows Alpha è privo di firma digitale. Il suo SHA-256 è `754a2b56a41d3ea5b6ff7d6b9de1a2530da652976e64df6b948257affc343f07`.
