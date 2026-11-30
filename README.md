@@ -1,6 +1,6 @@
 # Dragonbound · Aggiornamenti per i giocatori
 
-**[Scarica Dragonbound Launcher 0.9.0.2 Alpha per Windows](https://github.com/SirConcilio/dragonbound-updates/raw/refs/heads/main/downloads/Dragonbound-0.9-Alpha-Setup.exe)**
+**[Scarica Dragonbound Launcher 0.9.0.2 Alpha per Windows](https://github.com/SirConcilio/dragonbound-updates/releases/download/launcher-0.9.0.2-alpha/Dragonbound-0.9-Alpha-Setup.exe)**
 
 Puoi anche aprire la [pagina del file](downloads/Dragonbound-0.9-Alpha-Setup.exe) e premere **Download raw file**. Chiudi l'eventuale launcher aperto, avvia l'installer e scegli **Installa e apri**.
 
@@ -15,3 +15,7 @@ Il canale Alpha è preconfigurato. Se compare un errore dopo aver incollato un i
 Apri **Account**, scrivi il nome e premi **Accedi con il nome**. Il nickname resta su questo PC. Per il singleplayer offline prepara prima modpack e gioco online. In Prism verifica un account Microsoft con Minecraft Java e aggiungi un profilo offline con lo stesso nickname. Poi scegli **Gioca → Gioca offline come …**. Per il server autenticato seleziona in Prism l'account Microsoft.
 
 Il modpack corrente è **0.8.2 – Jewels of Berk**. L'installer Windows Alpha è privo di firma digitale. Il suo SHA-256 è `754a2b56a41d3ea5b6ff7d6b9de1a2530da652976e64df6b948257affc343f07`.
+
+## Collegare il mondo multiplayer
+
+Il proprietario può aprire [Collega server Minecraft](https://github.com/SirConcilio/dragonbound-updates/actions/workflows/server.yml) dal tablet e scegliere **Run workflow**. Inserisci l'indirizzo assegnato dall'host e la build effettivamente installata. I giocatori lo riceveranno dal canale al controllo successivo. Avvio, arresto e backup del mondo si gestiscono sul dispositivo o sul servizio che ospita Forge.

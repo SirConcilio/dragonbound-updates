@@ -1,0 +1,83 @@
+name: Collega server Minecraft
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: Canale dei giocatori
+        type: choice
+        options: [alpha, staging, stable]
+        default: alpha
+        required: true
+      address:
+        description: Indirizzo di gioco fornito dall'host (nome oppure nome con porta)
+        type: string
+        required: true
+      required_build:
+        description: Build del modpack effettivamente avviata sul server
+        type: string
+        required: true
+      maintenance:
+        description: Mostra il server in manutenzione
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ['.github/workflows/server.yml', 'tools/server.py']
+permissions:
+  contents: read
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prova configurazione su una copia temporanea dell'indice
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, sys, tempfile
+          sys.path.insert(0, "tools")
+          import server
+          source = json.loads(pathlib.Path("channels/alpha.json").read_bytes())
+          with tempfile.TemporaryDirectory() as tmp:
+              pointer = pathlib.Path(tmp) / "alpha.json"
+              pointer.write_text(json.dumps(source))
+              server.configure(pointer, "example.org:25565", source["build"], True)
+              result = json.loads(pointer.read_bytes())
+              assert result.pop("server") == dict(address="example.org:25565", requiredBuild=source["build"], maintenance=True)
+              assert result == {k:v for k,v in source.items() if k != "server"}
+              saved = pointer.read_bytes()
+              for host in ("https://github.com", "realm:", "host:66000", "user@host", "host/path", "a b", "-test", "host:0"):
+                  try: server.configure(pointer, host, source["build"], False)
+                  except ValueError: pass
+                  else: raise AssertionError(host)
+              assert pointer.read_bytes() == saved
+          PY
+  collega:
+    needs: verifica
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: multiplayer-channel
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Registra l'indirizzo per i giocatori
+        env:
+          CHANNEL: ${{ inputs.channel }}
+          ADDRESS: ${{ inputs.address }}
+          BUILD: ${{ inputs.required_build }}
+          MAINTENANCE: ${{ inputs.maintenance }}
+        run: |
+          python3 tools/server.py
+          git add -- "channels/$CHANNEL.json"
+          if ! git diff --cached --quiet; then
+            git config user.name 'Dragonbound Publisher'
+            git config user.email 'dragonbound-publisher@users.noreply.github.com'
+            git commit -m "Configura il server multiplayer del canale $CHANNEL"
+            git push origin HEAD:main
+          fi
