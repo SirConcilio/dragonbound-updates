@@ -18,7 +18,7 @@ Il canale Alpha è preconfigurato. Se compare un errore dopo aver incollato un i
 
 Apri **Account**, scrivi il nome e premi **Accedi con il nome**. Il nickname resta su questo PC. Per il singleplayer offline prepara prima modpack e gioco online. In Prism verifica un account Microsoft con Minecraft Java e aggiungi un profilo offline con lo stesso nickname. Poi scegli **Gioca → Gioca offline come …**. Per il server autenticato seleziona in Prism l'account Microsoft.
 
-Il modpack corrente è **0.8.2 – Jewels of Berk**. L'installer Windows Alpha è privo di firma digitale. Il suo SHA-256 è `a783fb7907dde2ce37e33d49317c619ea03a1bd84fc1cb7d4af1d13cff7061f7`.
+Il modpack corrente è **0.8.3 Alpha – Feur Skyland**. Il launcher scarica Feur Skyland 1.0.0 da Modrinth per entrambe le edizioni. Prova la generazione delle isole in un mondo nuovo o in una copia del salvataggio. L'installer Windows Alpha è privo di firma digitale. Il suo SHA-256 è `a783fb7907dde2ce37e33d49317c619ea03a1bd84fc1cb7d4af1d13cff7061f7`.
 
 ## Collegare il mondo multiplayer
 
