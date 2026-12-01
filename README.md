@@ -1,4 +1,20 @@
-# Dragonbound · Aggiornamenti per i giocatori
+# Dragonbound · Rise of the Riders
+
+[Official website / Sito ufficiale](https://sirconcilio.github.io/dragonbound-legal/) · [Release](https://github.com/SirConcilio/dragonbound-updates/releases) · [Privacy](https://sirconcilio.github.io/dragonbound-legal/privacy.html) · [Terms](https://sirconcilio.github.io/dragonbound-legal/terms.html)
+
+## Download e stato delle versioni · 1 dicembre 2026
+
+| Versione | Stato | Modalità |
+|---|---|---|
+| 0.9.0.4 Alpha | Versione di riferimento | Installer Windows, Prism |
+| 0.9.1 Direct Audio Test | Pre-release sperimentale | EXE manuale, accesso diretto in prova |
+| Modpack 0.9.0-neo.1 | Canale Alpha attivo | Minecraft 1.21.1 / NeoForge 21.1.268 / Java 21 |
+
+**[Prova Dragonbound 0.9.1 Direct Audio Test](https://github.com/SirConcilio/dragonbound-updates/releases/tag/v0.9.1-direct-audio-test)** · [Download EXE](https://github.com/SirConcilio/dragonbound-updates/releases/download/v0.9.1-direct-audio-test/Dragonbound-0.9.1-Direct-Test-Audio.exe)
+
+La pre-release introduce il controllo del volume nel menu, mute e salvataggio delle preferenze secondo le note di rilascio. Il collaudo audio completo è ancora aperto. L'accesso Microsoft diretto ha raggiunto i servizi Minecraft, che hanno risposto HTTP 403; la richiesta di autorizzazione dell'app è in attesa. Non è ancora possibile considerare disponibile il login diretto completo. Alcuni download CurseForge possono richiedere intervento manuale. Non usare questa versione per sostituire automaticamente la 0.9.0.4.
+
+Per giocare con il percorso di riferimento tramite Prism, usa invece il download seguente. Istruzioni, screenshot e checksum delle sezioni sottostanti si riferiscono alla serie 0.9.0.x, non all'EXE sperimentale.
 
 **[Scarica Dragonbound Launcher 0.9.0.4 Alpha per Windows](https://github.com/SirConcilio/dragonbound-updates/releases/download/launcher-0.9.0.4-alpha/Dragonbound-0.9-Alpha-Setup.exe)**
 
@@ -25,3 +41,15 @@ Chiudi Minecraft e Prism, installa il launcher 0.9.0.4 nella cartella consueta e
 ## Collegare il mondo multiplayer
 
 Il proprietario può aprire [Collega server Minecraft](https://github.com/SirConcilio/dragonbound-updates/actions/workflows/server.yml) dal tablet e scegliere **Run workflow**. Inserisci l'indirizzo assegnato dall'host e la build effettivamente installata. I giocatori lo riceveranno dal canale al controllo successivo. Avvio, arresto e backup del mondo si gestiscono sul dispositivo o sul servizio che ospita NeoForge.
+
+## Stato del progetto e supporto
+
+- Sito ufficiale bilingue e documenti legali 1.0 online.
+- Canale Alpha modpack invariato; la 0.9.1 è scaricabile solo manualmente.
+- Server pubblico DragonHaven non ancora disponibile; nessun indirizzo di server pubblicato nel canale Alpha.
+- Prossimi passi: autorizzazioni Minecraft e CurseForge, collaudo Lite/Ultra e multiplayer, installazione e aggiornamenti affidabili.
+- Supporto: [dragonboundsupport@gmail.com](mailto:dragonboundsupport@gmail.com). Non inviare password, token o codici di accesso nei report.
+
+## English summary
+
+Dragonbound is an independent Windows launcher and Minecraft Java Edition modpack project. The reference release is 0.9.0.4 Alpha using Prism. The 0.9.1 Direct Audio Test is a manual experimental download; direct Microsoft/Minecraft authentication is pending application approval and full testing. The automatic Alpha modpack channel remains on 0.9.0-neo.1. The public DragonHaven server is not available yet. See the [official bilingual website](https://sirconcilio.github.io/dragonbound-legal/) for project information and legal notices. A valid Minecraft Java Edition entitlement is required. Dragonbound is not affiliated with or endorsed by Mojang or Microsoft.
