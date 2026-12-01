@@ -1,4 +1,8 @@
-# Dragonbound · Rise of the Riders
+# DragonHaven (formerly Dragonbound)
+
+**Aggiornamento progetto / Project update — 1 dicembre 2026.** Il progetto adotterà il marchio DragonHaven per modpack, launcher e community. È prevista una mod proprietaria, DragonHaven Chronicles, per missioni con verifiche automatiche. La prossima versione Modrinth First è in sviluppo; non è ancora una release utilizzabile. I link e i download Dragonbound esistenti rimangono validi durante la transizione; nessun aggiornamento automatico è stato promosso.
+
+DragonHaven is the planned unified brand. DragonHaven Chronicles is a planned custom quest mod, not yet released. Existing Dragonbound downloads and URLs remain in use during the transition.
 
 [Official website / Sito ufficiale](https://sirconcilio.github.io/dragonbound-legal/) · [Release](https://github.com/SirConcilio/dragonbound-updates/releases) · [Privacy](https://sirconcilio.github.io/dragonbound-legal/privacy.html) · [Terms](https://sirconcilio.github.io/dragonbound-legal/terms.html)
 
